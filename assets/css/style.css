@@ -1,0 +1,136 @@
+
+body {
+    background-color: black;
+}
+#carousel-imgs-section {
+  position: relative;
+  height: 110vh;
+  overflow: hidden;
+    
+
+}
+
+.carousel-imgs-main {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  transition: all .25s ease;
+  
+}
+
+
+
+.search_icon_box i {
+    padding: 15px;
+    
+}
+
+.sec-one {
+  position: absolute;
+  top: 25%;
+  left: 3%;
+  width: 100%;
+  color: whitesmoke;
+  z-index: 3;
+}
+
+
+
+
+
+.img-box{
+    width: 200px;
+    /* height: 50px; */
+    
+}
+
+.main_btn_hero button {
+    background-color: #ffffff8e;
+    color: #FFFFFF;
+    padding: 5px 18px;
+    border-radius: 9px;
+    
+    
+}
+
+.main_btn_hero button:hover{
+    background-color: #FFFFFF;
+    color: black;
+}
+
+.plus_main i {
+    background-color: #ffffff8e;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    padding: 5px 6px;
+    
+}
+
+.plus_main i:hover{
+    background-color: #FFFFFF;
+    color: black;
+}
+
+.sect-two img{
+    width: 250px;
+
+    /* height: 30?0px; */
+    object-fit: cover;
+    border-radius: 10px;
+
+    
+}
+
+
+.sect-two i{
+    border: 1px solid whitesmoke;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sect-two i:hover{
+    background-color: #ffffff8e;
+
+}
+
+.main_img_box_container{
+    /* make the row horizontally scrollable and prevent wrapping/shrinking */
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    display: flex; /* Tailwind may already set this, but ensure here */
+    flex-wrap: nowrap;
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+
+.main_img_box{
+    /* keep each box at its intrinsic size and prevent shrinking */
+    flex: 0 0 auto;
+    padding-top: 10px;
+}
+
+/* target only the images inside the scrolling row so other images keep existing rules */
+.main_img_box img{
+    width: 300px; /* choose the visible width you want */
+    height: 180px; /* fixed height keeps layout stable */
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.main_img_box:hover {
+    transform: translateY(-10px);
+}
